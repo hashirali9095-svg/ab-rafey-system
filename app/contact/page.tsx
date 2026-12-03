@@ -35,7 +35,7 @@ export default function ContactPage() {
     return () => clearTimeout(t);
   }, [cooldown]);
 
-  function onSubmit(e: React.FormEvent) {
+  async function onSubmit(e: React.FormEvent) {
     e.preventDefault();
     if (cooldown > 0) {
       setErrors({ form: `Please wait ${cooldown}s before sending again.` });
@@ -61,6 +61,24 @@ export default function ContactPage() {
       return;
     }
     setErrors({});
+    const api = process.env.NEXT_PUBLIC_API_URL;
+    if (api) {
+      try {
+        const res = await fetch(`${api}/api/v1/inquiries`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Idempotency-Key": crypto.randomUUID(),
+          },
+          body: JSON.stringify(clean),
+        });
+        if (!res.ok) throw new Error("Request failed");
+      } catch {
+        setErrors({ form: "Server unreachable. Use Email or WhatsApp below." });
+        setStatus("error");
+        return;
+      }
+    }
     setStatus("success");
     setCooldown(30);
     setNums([Math.floor(Math.random() * 8) + 2, Math.floor(Math.random() * 8) + 2]);
