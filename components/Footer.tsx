@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Mail, Phone, MapPin, Share2, ExternalLink } from "lucide-react";
+import { Mail, Phone, MapPin, Share2 } from "lucide-react";
 import { COMPANY } from "@/lib/constants";
 import { Logo } from "@/components/Logo";
 
@@ -27,6 +27,7 @@ const contactLinks = [
 ];
 
 const footerNav = [
+  { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/services", label: "Services" },
   { href: "/contact", label: "Contact" },

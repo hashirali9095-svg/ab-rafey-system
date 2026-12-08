@@ -16,7 +16,7 @@ export function isValidEmail(value: string): boolean {
   return re.test(value.trim());
 }
 
-const PAKISTAN_MOBILE_RE = /^\+92\s?3\d{2}\s?\d{3}\s?\d{4}$/;
+const PAKISTAN_MOBILE_RE = /^\+923\d{9}$/;
 
 export function isValidPhone(value: string): boolean {
   const normalized = value.replace(/\s/g, "");

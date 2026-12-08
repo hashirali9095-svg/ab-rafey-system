@@ -86,7 +86,31 @@ export const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/services", label: "Services" },
+  { href: "/demo", label: "Demo" },
   { href: "/contact", label: "Contact" },
   { href: "/privacy-policy", label: "Privacy Policy" },
   { href: "/terms", label: "Terms" },
+] as const;
+
+export const PROJECT_TYPES = [
+  { value: "web-app", label: "Web Application" },
+  { value: "mobile-app", label: "Mobile Application" },
+  { value: "api-service", label: "API Service" },
+  { value: "enterprise-system", label: "Enterprise System" },
+] as const;
+
+export const TEAM_SIZES = [
+  { value: 2, label: "2-3 People" },
+  { value: 5, label: "4-6 People" },
+  { value: 8, label: "7-10 People" },
+  { value: 12, label: "11-15 People" },
+] as const;
+
+export const MODULES = [
+  { id: "frontend", name: "Frontend UI" },
+  { id: "backend", name: "Backend API" },
+  { id: "database", name: "Database Design" },
+  { id: "auth", name: "Authentication" },
+  { id: "payments", name: "Payment Integration" },
+  { id: "analytics", name: "Analytics" },
 ] as const;
