@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Home | AB RAFEY SYSTEM (SMC-PRIVATE) LIMITED",
-  description: "Custom software development, IT consultancy, system analysis, QA, outsourcing, and computer sciences R&D from Islamabad, Pakistan.",
+  description: "Custom software development, IT consultancy, system analysis, QA, outsourcing, and computer sciences R&D. Registered with SECP CUIN 0359741 and FBR NTN K337955-5.",
   alternates: { canonical: "/" },
 };
 
@@ -18,7 +18,7 @@ export default function Home() {
       <section className="px-4 py-12 md:px-8 lg:py-20">
         <div className="mx-auto max-w-5xl text-center">
           <h1 className="text-3xl md:text-5xl font-bold leading-tight mb-6">
-            Custom Software and IT Services from Islamabad
+            Custom Software and IT Services
           </h1>
           <p className="text-lg md:text-xl text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed">
             {COMPANY.name} delivers custom software development, IT consultancy,

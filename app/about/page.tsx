@@ -18,7 +18,7 @@ export default function AboutPage() {
         <div className="grid gap-12 md:grid-cols-2">
           <div>
             <p className="text-lg text-slate-600 leading-relaxed mb-6">
-              {COMPANY.name} is a registered private limited company based in
+              {COMPANY.name} is a registered private limited company based in Pakistan
               Islamabad, Pakistan, providing professional IT and software
               development services to public and private sector clients.
             </p>
