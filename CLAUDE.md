@@ -93,11 +93,9 @@ Keep `package.json` minimal and audited (`npm audit` clean); install zero unnece
 # 3. UI/UX DESIGN SYSTEM
 
 Palette (authoritative corporate palette, no purple/violet/neon):
-- Deep Midnight Slate: `#0F172A`
-- Crisp White: `#FFFFFF`
-- Cool Light Gray: `#F8FAFC`
-- Slate Border: `#E2E8F0`
-- Deep Cobalt / Steel Blue: `#1E40AF` / `#0369A1` as the primary accent.
+-60% Grey: #1F2937, #374151, #F3F4F6
+-30% Silver: #E5E7EB, #D1D5DB
+-10% Red: #DC2626
 
 Buttons: sharp corners only (no `rounded-full`).
 Typography: clean, architectural, typography-driven cards. Icons: `lucide-react` stroke icons only.
